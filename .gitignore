@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data files (too large)
+data/raw/*.csv
+data/monthly/*.csv
+!data/raw/ourairports.csv
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQL Server backup
+*.bak
+
+# Large output files (optional - keep charts but not large models)
+outputs/*.pkl
+*.h5
